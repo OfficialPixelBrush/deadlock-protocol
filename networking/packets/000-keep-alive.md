@@ -1,13 +1,13 @@
 ---
-title: "0x00: Keep Alive"
-description: Sent once a second by the server and client
+title: "Nothing"
+description: Who knows
 order: 1
 ---
 
-# Keep Alive
+# TBD
 
-| Packet ID | Direction | Mojang Name       | MCP Name           |
-| --------- | --------- | ----------------- | ------------------ |
-| `0x00`    | Both      | `KeepAlivePacket` | `Packet0KeepAlive` |
+| Packet ID | Direction | 
+| --------- | --------- | 
+| `0x00`    | ?      |
 
-This packet was presumably originally used to keep the connection alive, but is now completely unused. Strangely, this packet is sent serverbound every second when the client is on the "downloading terrain" screen.
+To be filled out

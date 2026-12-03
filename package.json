@@ -1,5 +1,5 @@
 {
-  "name": "beta-wiki",
+  "name": "deadlock-protocol",
   "version": "0.1.0",
   "dependencies": {
     "markdown-it-mathjax3": "^4",

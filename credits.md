@@ -20,44 +20,11 @@ const members = [
     {
         avatar: "https://avatars.githubusercontent.com/u/86132148",
         name: "mudkip",
-        title: "Creator of the Original Wiki",
+        title: "Creator of the Original Minecraft Beta Wiki",
         links: [
             {
                 icon: "github",
                 link: "https://github.com/mudkjp"
-            }
-        ]
-    },
-    {
-        avatar: "https://avatars.githubusercontent.com/u/15125899",
-        name: "tomast1337",
-        title: "Contributor",
-        links: [
-            {
-                icon: "github",
-                link: "https://github.com/tomast1337"
-            }
-        ]
-    },
-    {
-        avatar: "https://avatars.githubusercontent.com/u/265255269",
-        name: "esora512",
-        title: "Contributor",
-        links: [
-            {
-                icon: "github",
-                link: "https://github.com/esora512"
-            }
-        ]
-    },
-    {
-        avatar: "https://avatars.githubusercontent.com/u/96804457",
-        name: "takeraparterer",
-        title: "Contributor",
-        links: [
-            {
-                icon: "github",
-                link: "https://github.com/takeraparterer"
             }
         ]
     },
@@ -71,7 +38,7 @@ const members = [
             Credits
         </template>
         <template #lead>
-            People who have helped Beta Wiki in some way. You can contribute too!
+            People who have helped the Wiki in some way. You can contribute too!
         </template>
     </VPTeamPageTitle>
     <VPTeamMembers :members />
