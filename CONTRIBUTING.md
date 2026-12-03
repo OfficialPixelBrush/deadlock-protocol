@@ -1,14 +1,14 @@
 # Contributing
 
-There are many ways in which anyone can contribute to the wiki. [Look at the repository on Github](https://github.com/OpenBetaGroup/beta-wiki/)!
+There are many ways in which anyone can contribute to the wiki. [Look at the repository on Github](https://github.com/OfficialPixelBrush/deadlock-protocol/)!
 
 ## Confirming existing information
 
-Simply double, triple or quintupple checking that all information presented on the wiki is factually correct is a huge help. Small oversights and errors can slip through easily, so people just making sure everything's right is a huge help! If you find anything that's wrong, either fix it yourself by making a [Pull Request](#pull-request) or filing an [issue on the GitHub](https://github.com/OpenBetaGroup/beta-wiki/issues) so someone else can fix it.
+Simply double, triple or quintupple checking that all information presented on the wiki is factually correct is a huge help. Small oversights and errors can slip through easily, so people just making sure everything's right is a huge help! If you find anything that's wrong, either fix it yourself by making a [Pull Request](#pull-request) or filing an [issue on the GitHub](https://github.com/OfficialPixelBrush/deadlock-protocol/issues) so someone else can fix it.
 
 ## Fixing issues
 
-If you [find an issue on GitHub](https://github.com/OpenBetaGroup/beta-wiki/issues) that strikes your fancy, or you think you can resolve, please do so!
+If you [find an issue on GitHub](https://github.com/OfficialPixelBrush/deadlock-protocol/issues) that strikes your fancy, or you think you can resolve, please do so!
 
 ## Pull Request
 
@@ -59,14 +59,9 @@ The following is a list of stylistic and formal considerations that should be ta
 1. **Booleans** are either `true` or `false`
 1. **Strings** are also monospaced (`Test String`)
 1. There shall never be any quotes around Strings
-1. **String8** and **String16s** are not differentiated, mainly due to how rarely String8 is used
 1. If a **String** is empty, the exact contents between the following quoted block can be used, "(EMPTY)". It should **NOT** be monospaced, as that could be mistaken for a string with `(EMPTY)` as its contents.
 1. Unless necessary for the sake of accuracy (i.e. world generation), any floating-point numbers should only be limited to 2 decimal places (`15.24`)
-
-## Additions
-
-1. If a block or item ID is used, the designated **English (US)** name must also be included in brackets, alongside a texture swatch (e.g. `276` (<TextureSwatch texture_name="items/diamond_sword" label="Diamond Sword" />)). When there is no valid block or item texture then a lone label is acceptable as well.
-1. The same applies to any numerical value with a different known meaning than the number itself (`1` (Swing Arm))
+1. Enums should have their label included, alongside the number (`1` (Swing Arm))
 
 ## Code blocks
 

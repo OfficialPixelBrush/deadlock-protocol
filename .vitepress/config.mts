@@ -55,7 +55,7 @@ export default defineConfig(
       useFolderTitleFromIndexFile: true,
       useTitleFromFrontmatter: true,
       sortMenusByFrontmatterOrder: true,
-      rootGroupText: "Beta Wiki",
+      rootGroupText: "Deadlock Protocol",
       useFolderLinkFromIndexFile: true,
       excludeByGlobPattern: [
         "CONTRIBUTING.md",
