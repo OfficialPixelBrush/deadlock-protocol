@@ -6,12 +6,9 @@ export default defineConfig(
     {
       base: "/deadlock-protocol",
       title: "Deadlock Protocol",
-      description:
-        "A resource documenting the Deadlock Networking Protocol",
+      description: "A resource documenting the Deadlock Networking Protocol",
 
-      head: [
-        ["meta", { property: "og:type", content: "website" }],
-      ],
+      head: [["meta", { property: "og:type", content: "website" }]],
 
       // MPA builds without javascript, but has to do full-page reload when you navigate between pages
       mpa: false,
@@ -30,16 +27,17 @@ export default defineConfig(
           {
             text: "Credits",
             link: "/credits",
-          }
+          },
         ],
         socialLinks: [
           {
             icon: "github",
             link: "https://github.com/OfficialPixelBrush/deadlock-protocol",
-          }
+          },
         ],
         editLink: {
-          pattern: "https://github.com/OfficialPixelBrush/deadlock-protocol/edit/main/:path",
+          pattern:
+            "https://github.com/OfficialPixelBrush/deadlock-protocol/edit/main/:path",
         },
       },
       markdown: {
@@ -57,11 +55,7 @@ export default defineConfig(
       sortMenusByFrontmatterOrder: true,
       rootGroupText: "Deadlock Protocol",
       useFolderLinkFromIndexFile: true,
-      excludeByGlobPattern: [
-        "CONTRIBUTING.md",
-        "LICENSE.md",
-        "credits.md",
-      ],
+      excludeByGlobPattern: ["CONTRIBUTING.md", "LICENSE.md", "credits.md"],
       excludeFilesByFrontmatterFieldName: "exclude",
       collapsed: true,
       collapseDepth: 2,

@@ -15,4 +15,3 @@ hero:
 
 > [!NOTE]
 > Super WIP still!
-
