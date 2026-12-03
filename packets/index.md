@@ -1,5 +1,5 @@
 ---
-order: 0
+order: 4
 description: Packets can be described as messages that go between the client and server
 ---
 

@@ -59,6 +59,7 @@ export default defineConfig(
       useFolderLinkFromIndexFile: true,
       excludeByGlobPattern: [
         "CONTRIBUTING.md",
+        "LICENSE.md",
         "credits.md",
       ],
       excludeFilesByFrontmatterFieldName: "exclude",

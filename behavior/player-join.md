@@ -1,5 +1,5 @@
 ---
-order: 10
+order: 3
 description: The behavior observed when a new player joins the server
 ---
 
